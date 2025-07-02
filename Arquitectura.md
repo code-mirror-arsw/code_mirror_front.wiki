@@ -26,3 +26,6 @@ Cada microservicio representa un **contexto funcional claro** (como autenticaci�
 - Alta cohesión y bajo acoplamiento.
 - Fácil integración de nuevas funcionalidades.
 - Posibilidad de usar distintos lenguajes o tecnologías por microservicio.
+
+![image](https://github.com/user-attachments/assets/3904a8eb-0a6f-411a-be4b-1ddb2b2c7711)
+
