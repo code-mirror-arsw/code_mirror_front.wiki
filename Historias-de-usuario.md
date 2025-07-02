@@ -1,3 +1,95 @@
+# 🧠 Gestión Ágil del Proyecto – Metodología Scrum
+
+Este proyecto se desarrolla bajo la metodología **Scrum**, enfocada en la entrega iterativa e incremental de valor. El equipo trabaja en ciclos definidos llamados **sprints**, cada uno con entregables funcionales y validación continua.
+
+---
+
+## 🧩 Épicas
+
+Las historias de usuario han sido organizadas en **épicas** para facilitar la planificación y visualización de funcionalidades relacionadas. Cada épica agrupa una serie de historias con un objetivo común.
+
+| Épica | Descripción |
+|-------|-------------|
+| 🛡️ Autenticación y Seguridad | Control de acceso, roles, sesiones, y manejo de identidad. |
+| 📢 Gestión de Ofertas | Creación, visualización, y postulación de ofertas laborales. |
+| 🎥 Entrevistas Grupales | Gestión, programación y ejecución de entrevistas colaborativas. |
+| 📨 Notificaciones y Seguimiento | Comunicación por correo de eventos relevantes. |
+| 👨‍💻 Evaluación Técnica | Evaluación automatizada y visualización del perfil del candidato. |
+
+---
+
+## 🗓️ Planificación de Sprints
+
+El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
+
+| Sprint | Estado | Objetivo principal |
+|--------|--------|--------------------|
+| Sprint 1 | ✅ Finalizado | Login, publicación de ofertas, postulaciones. |
+| Sprint 2 | 🔄 En progreso | Entrevistas grupales, sala colaborativa y notificaciones. |
+| Sprint 3 | ⏳ Pendiente | Evaluación automática y mejoras técnicas finales. |
+
+---
+
+## 🧩 Épicas y sus Historias de Usuario
+
+### 🛡️ Épica: Autenticación y Seguridad
+
+- Historia #1: Login con roles diferenciados
+- Historia #8: Acceder a sala privada
+
+---
+
+### 📢 Épica: Gestión de Ofertas
+
+- Historia #2: Publicar una oferta
+- Historia #3: Visualizar nuevas ofertas en tiempo real
+- Historia #4: Postularse a una oferta
+- Historia #5: Aceptar candidatos y agruparlos
+- Historia #6: Filtro automático de candidatos según perfil
+
+---
+
+### 🎥 Épica: Entrevistas Grupales
+
+- Historia #7: Programar entrevistas
+- Historia #9: Sala colaborativa con código y audio en tiempo real
+
+---
+
+### 📨 Épica: Notificaciones y Seguimiento
+
+- Historia #10: Envío de notificaciones automáticas
+
+---
+
+### 👨‍💻 Épica: Evaluación Técnica
+
+- Historia #11: Evaluar automáticamente el código
+- Historia #12: Visualizar el perfil técnico del candidato
+
+---
+
+## ✅ Criterios de Calidad
+
+- Todas las historias están cubiertas con **criterios de aceptación verificables**.
+- Las funcionalidades están priorizadas por valor al usuario.
+- Los entregables de cada sprint son **funcionales y probados**.
+- Se utilizan **tokens JWT**, validación por rol, restricciones por horario y enlaces encriptados.
+- Cada microservicio solo acepta solicitudes del API Gateway.
+
+---
+
+## 🛠️ Herramientas y Proceso
+
+- Seguimiento en [Jira/Trello/Notion] *(según el que uses)*.
+- Revisión diaria (Daily Scrum).
+- Planificación de sprint y retrospectiva cada 3 semanas.
+- Pull Requests con revisión obligatoria y pruebas unitarias.
+
+
+## descripcion de cada historia de usuario
+
+
 ---
 ## 🧠 Historias de Usuario
 
