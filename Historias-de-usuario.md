@@ -254,3 +254,9 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 - [ ] Acceso directo a CV, LinkedIn, GitHub.
 - [ ] Vista organizada y clara del perfil.
 - [ ] Posibilidad de descargar o guardar el perfil.
+
+
+
+## Planeación en azure devops
+
+https://dev.azure.com/santiagocoronado-p/code%20mirror/_settings/serviceHooks
