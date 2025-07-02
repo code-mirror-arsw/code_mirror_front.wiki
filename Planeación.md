@@ -81,16 +81,13 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 
 ## 🛠️ Herramientas y Proceso
 
-- Seguimiento en [Jira/Trello/Notion] *(según el que uses)*.
-- Revisión diaria (Daily Scrum).
+- Seguimiento en Azure devops.
 - Planificación de sprint y retrospectiva cada 3 semanas.
 - Pull Requests con revisión obligatoria y pruebas unitarias.
 
 
 ## descripcion de cada historia de usuario
 
-
----
 ## 🧠 Historias de Usuario
 
 ---
