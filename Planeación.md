@@ -1,6 +1,6 @@
 # 🧠 Gestión Ágil del Proyecto – Metodología Scrum
 
-Este proyecto se desarrolla bajo la metodología **Scrum**, enfocada en la entrega iterativa e incremental de valor. El equipo trabaja en ciclos definidos llamados **sprints**, cada uno con entregables funcionales y validación continua.
+Este proyecto se desarrolla bajo la metodología **Scrum**, enfocada en la entrega iterativa e incremental de valor. se va a trabajar  en ciclos definidos llamados **sprints**, cada uno con entregables funcionales y validación continua.
 
 ---
 
