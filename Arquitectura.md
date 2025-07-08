@@ -34,3 +34,5 @@ Cada microservicio representa un **contexto funcional claro** (como autenticaci√
 ## link de arquitectura
 https://app.diagrams.net/?src=about#G1a9TzZ_1vHQhO2UbQIYX_ac_klmSKoY1Z#%7B%22pageId%22%3A%22UwSg3yvzD6RNjr8wR05G%22%7D
 
+
+
