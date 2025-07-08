@@ -27,5 +27,11 @@ Cada microservicio representa un **contexto funcional claro** (como autenticaci�
 - Fácil integración de nuevas funcionalidades.
 - Posibilidad de usar distintos lenguajes o tecnologías por microservicio.
 
-![image](https://github.com/user-attachments/assets/3904a8eb-0a6f-411a-be4b-1ddb2b2c7711)
+
+
+<img src="https://github.com/user-attachments/assets/9b16132e-f3e8-421b-8c0e-736c64431f09" alt="arquitectura drawio" width="5000" height="1300"/>
+
+## link de arquitectura
+https://app.diagrams.net/?src=about#G1a9TzZ_1vHQhO2UbQIYX_ac_klmSKoY1Z#%7B%22pageId%22%3A%22UwSg3yvzD6RNjr8wR05G%22%7D
+
 
