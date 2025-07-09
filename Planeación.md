@@ -172,6 +172,9 @@ Diagrama:
 - [ ] Registro de la evaluación 
 - [ ] No permitir repostularse si la oferta está cerrada o sin cupo  
 
+
+---
+
 ### 🔹 Historia #6: Aceptar candidatos y agruparlos
 
 **Como** entrevistador  
