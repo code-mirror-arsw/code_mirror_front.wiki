@@ -123,6 +123,12 @@ Diagrama:
 - [ ] Persiste un registro **PerfilTécnico** vinculado al usuario  
 - [ ] Opción de revisar 
 
+## diagrama:
+
+![image](https://github.com/user-attachments/assets/bbcddf9a-e6e3-4c75-aed9-b89c3b3c7c70)
+
+
+
 ---
 
 ### 🔹 Historia #3: Publicar una oferta
