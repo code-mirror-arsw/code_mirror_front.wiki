@@ -9,18 +9,18 @@ El sistema está desarrollado bajo una arquitectura de **microservicios**, lo qu
 Cada microservicio contiene su propio conjunto de tablas internas, y solo aquellas colecciones embebidas o relaciones internas (como listas de participantes) se representan con claves foráneas **dentro del mismo servicio**.
 
 ---
-
 ### ✅ Ejemplo de Relaciones
 
-| Servicio           | Entidades                              | Relaciones internas                       |
-|--------------------|-----------------------------------------|-------------------------------------------|
-| `user_service`     | `user`                                  | Sin relaciones internas                   |
-| `offer_service`    | `job_offers`, `job_offer_participants`  | 1:N entre ofertas y participantes         |
-| `interview_service`| `interviews`, `interview_participants` | 1:N entre entrevistas y sus participantes |
+| Servicio            | Entidades                                      | Relaciones internas                                  |
+|---------------------|-------------------------------------------------|------------------------------------------------------|
+| `user_service`      | `user`, `public_profile`                        | 1 : 1 entre usuario y perfil público                 |
+| `offer_service`     | `job_offers`, `job_offer_participants`          | 1 : N entre ofertas y participantes                  |
+| `interview_service` | `interviews`, `interview_participants`          | 1 : N entre entrevistas y sus participantes          |
 
 ---
 
 > ⚠️ Las referencias como `offerId`, `userId` o `adminEmail` en servicios cruzados se manejan **como texto plano** (UUID o email), y cualquier validación o combinación entre ellos se resuelve **desde el Backend**, nunca a nivel de base de datos.
+
 
 ---
 
