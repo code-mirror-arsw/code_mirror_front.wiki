@@ -33,5 +33,4 @@ En el siguiente apartado se presenta el **diagrama lógico de bases de datos**, 
 
 ## diagrama de base de datos 
 
-![image](https://github.com/user-attachments/assets/82cc4303-1900-4a0e-b99f-9a198b859f59)
-
+![image](https://github.com/user-attachments/assets/c2800d36-1ee4-4f92-acac-e7acddb3ee64)
