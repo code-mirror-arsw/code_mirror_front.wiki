@@ -89,6 +89,6 @@
 
 ---
 
-
-![image](https://github.com/user-attachments/assets/5cfd1528-3ccd-4f78-b25d-f7cf5323d72e)
+Diagrama de infrastructura:
+https://app.diagrams.net/?src=about#G1a9TzZ_1vHQhO2UbQIYX_ac_klmSKoY1Z#%7B%22pageId%22%3A%22UwSg3yvzD6RNjr8wR05G%22%7D
 
