@@ -106,10 +106,26 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 - [ ] Autenticación segura (por ejemplo, token JWT o sesiones cifradas).
 - [ ] No permitir el acceso a funcionalidades fuera del rol del usuario autenticado.
 
+Diagrama:
+
+![image](https://github.com/user-attachments/assets/874c9834-a8d3-41a7-8c91-0ca50156437f)
 
 ---
 
-### 🔹 Historia #2: Publicar una oferta
+### 🔹 Historia #2 ‑ Creación / actualización de perfil técnico (CV parsing)
+**Como** candidato  
+**Quiero** subir mi hoja de vida 
+**Para** generar y almacenar automáticamente mi perfil técnico en la plataforma
+
+**Criterios de aceptación**
+- [ ] Carga de CV en PDF
+- [ ] Envío del documento a ChatGPT para extraer: habilidades, años de experiencia, nivel académico
+- [ ] Persiste un registro **PerfilTécnico** vinculado al usuario  
+- [ ] Opción de revisar 
+
+---
+
+### 🔹 Historia #3: Publicar una oferta
 
 **Como** entrevistador  
 **Quiero** poder crear una oferta de trabajo  
@@ -122,34 +138,31 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 
 ---
 
-### 🔹 Historia #3: Visualizar nuevas ofertas en tiempo real
+### 🔹 Historia #4: Visualizar nuevas ofertas
 
 **Como** entrevistado  
-**Quiero** ver en tiempo real las nuevas ofertas que publican los entrevistadores  
+**Quiero** ver las nuevas ofertas que publican los entrevistadores  
 **Para** poder postularme rápidamente a oportunidades relevantes
 
 **Criterios de aceptación**:
-- [ ] Visualización automática de nuevas ofertas sin necesidad de recargar la página.
-- [ ] Las ofertas deben incluir título, descripción, tecnologías requeridas y límite de postulantes.
-- [ ] Las ofertas nuevas deben destacarse temporalmente (ej. con un indicador de “nueva”).
+- [ ] Visualización automática de nuevas ofertas.
+- [ ] Las ofertas deben incluir título, descripción y límite de postulantes.
+- [ ] Las ofertas nuevas deben destacarse temporalmente
 
 
 ---
 
-### 🔹 Historia #4: Postularse a una oferta
-
+### 🔹 Historia #5 ‑ Postularse a una oferta con pre‑calificación IA
 **Como** candidato  
-**Quiero** postularme a una oferta  
-**Para** participar en una posible entrevista
+**Quiero** postularme y obtener una respuesta inmediata de “Aplica / No aplica”  
+**Para** saber si continúo en el proceso
 
-**Criterios de aceptación**:
-- [ ] Visualización de ofertas activas.
-- [ ] Botón de postulación visible si no me he postulado.
-- [ ] Notificación de postulación enviada por correo.
+**Criterios de aceptación**
+- [ ] Mostrar  justificación 
+- [ ] Registro de la evaluación 
+- [ ] No permitir repostularse si la oferta está cerrada o sin cupo  
 
----
-
-### 🔹 Historia #5: Aceptar candidatos y agruparlos
+### 🔹 Historia #6: Aceptar candidatos y agruparlos
 
 **Como** entrevistador  
 **Quiero** aceptar postulantes y agruparlos automáticamente  
@@ -161,20 +174,6 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 - [ ] Agrupación automática por bloques de 4 (o cantidad definida).
 
 ---
-
-### 🔹 Historia #6: Filtro automático de candidatos según perfil
-
-**Como** entrevistador  
-**Quiero** aplicar filtros automáticos según hoja de vida y perfil técnico  
-**Para** reducir revisiones manuales innecesarias
-
-**Criterios de aceptación**:
-- [ ] Importar CV o vincular LinkedIn/GitHub.
-- [ ] Filtrar por tecnologías, experiencia, idiomas, ubicación.
-- [ ] Visualizar candidatos filtrados y descartados.
-
----
-
 ### 🔹 Historia #7: Programar entrevistas
 
 **Como** entrevistador  
@@ -223,22 +222,20 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 
 **Criterios de aceptación**:
 - [ ] Enviar correos de aceptación y rechazo.
-- [ ] Aviso cuando falta 1 hora y 10 minutos para la entrevista.
 - [ ] Confirmación de registro y postulación.
 
 ---
 
-### 🔹 Historia #11: Evaluar automáticamente el código
-
+### 🔹 Historia #11 ‑ Evaluación automática de código con ChatGPT
 **Como** entrevistador  
-**Quiero** que el sistema ejecute y valide código automáticamente  
-**Para** facilitar la evaluación técnica de candidatos
+**Quiero** que el sistema ejecute y valide el código que envían los candidatos con ayuda de ChatGPT  
+**Para** recibir feedback inmediato y objetivo
 
-**Criterios de aceptación**:
-- [ ] Envío de código desde el editor.
-- [ ] Evaluación en un contenedor con test predefinidos.
-- [ ] Retroalimentación inmediata al entrevistador.
-
+**Criterios de aceptación**
+- [ ] Envío de snippets desde el editor colaborativo  
+- [ ] Envío del resultado a ChatGPT para análisis cualitativo
+- [ ] Mostrar feedback detallado al entrevistador 
+- [ ] Almacenar informe en la oferta y vincularlo al candidato  
 ---
 
 ### 🔹 Historia #12: Visualizar el perfil técnico del candidato
@@ -248,7 +245,7 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 **Para** tomar decisiones informadas durante la selección
 
 **Criterios de aceptación**:
-- [ ] Acceso directo a CV, LinkedIn, GitHub.
+- [ ] Acceso directo a CV.
 - [ ] Vista organizada y clara del perfil.
 - [ ] Posibilidad de descargar o guardar el perfil.
 
