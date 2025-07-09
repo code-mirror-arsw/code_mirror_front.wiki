@@ -136,6 +136,11 @@ Diagrama:
 - [ ] Oferta visible públicamente para usuarios autenticados.
 - [ ] La oferta debe permitir número máximo de postulantes.
 
+## diagrama:
+
+![image](https://github.com/user-attachments/assets/edae21a4-30e8-4d02-b397-c5e7361a3170)
+
+
 ---
 
 ### 🔹 Historia #4: Visualizar nuevas ofertas
@@ -148,6 +153,11 @@ Diagrama:
 - [ ] Visualización automática de nuevas ofertas.
 - [ ] Las ofertas deben incluir título, descripción y límite de postulantes.
 - [ ] Las ofertas nuevas deben destacarse temporalmente
+
+## diagrama:
+
+![image](https://github.com/user-attachments/assets/7193373a-327d-41f3-9570-f12fd6fbf298)
+
 
 
 ---
@@ -173,6 +183,10 @@ Diagrama:
 - [ ] Botón para aceptar postulantes.
 - [ ] Agrupación automática por bloques de 4 (o cantidad definida).
 
+## diagrama:
+
+![image](https://github.com/user-attachments/assets/e7b90240-113f-4bd8-98a8-29ed7d727fdc)
+
 ---
 ### 🔹 Historia #7: Programar entrevistas
 
@@ -184,6 +198,9 @@ Diagrama:
 - [ ] Selección de fechas y horarios.
 - [ ] Asignación de grupo a un horario específico.
 - [ ] Envío de notificación a los participantes.
+
+## diagrama:
+![image](https://github.com/user-attachments/assets/a966ec9d-4e9a-40e6-af8b-fb47176c837c)
 
 ---
 
@@ -200,6 +217,10 @@ Diagrama:
 
 ---
 
+## diagrama:
+![image](https://github.com/user-attachments/assets/692bfac0-9fc6-4ef9-867e-3da0b63443ac)
+
+
 ### 🔹 Historia #9: Sala colaborativa con código y audio en tiempo real
 
 **Como** entrevistador  
@@ -212,6 +233,15 @@ Diagrama:
 - [ ] Interfaz fluida para todos los miembros.
 - [ ] Sesión segura y moderable por el entrevistador.
 
+## diagrama de texto en tiempo real
+
+![image](https://github.com/user-attachments/assets/d78905e2-d99b-4931-9c6a-b4fdea9d3047)
+
+## diagrama de audio en tiempo real
+
+![image](https://github.com/user-attachments/assets/146e4fba-9476-4b39-a072-cc0200589248)
+
+
 ---
 
 ### 🔹 Historia #10: Envío de notificaciones automáticas
@@ -223,6 +253,11 @@ Diagrama:
 **Criterios de aceptación**:
 - [ ] Enviar correos de aceptación y rechazo.
 - [ ] Confirmación de registro y postulación.
+
+## diagrama:
+
+![image](https://github.com/user-attachments/assets/a90773f1-f549-48e5-9b77-c355bfd36c65)
+
 
 ---
 
