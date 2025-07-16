@@ -267,10 +267,33 @@ Diagrama:
 
 ![image](https://github.com/user-attachments/assets/a90773f1-f549-48e5-9b77-c355bfd36c65)
 
+---
+
+### 🔹 Historia #13: Generación automática de problemas de código
+
+**Como** un entrevistador,  
+**Quiero** generar un problema de programación personalizado con la ayuda de una IA  
+**Para** crear desafíos técnicos relevantes y a medida para cada proceso de selección.
 
 ---
 
-### 🔹 Historia #11 ‑ Evaluación automática de código con ChatGPT
+#### ✅ Criterios de Aceptación
+
+- [ ] Poder especificar el lenguaje de programación para el problema.  
+- [ ] El sistema debe generar un título, una descripción clara y casos de prueba de ejemplo.  
+- [ ] El problema generado debe guardarse y estar disponible para ser utilizado en una entrevista.  
+- [ ] La interfaz debe mostrar el problema generado para su revisión por parte del entrevistador.
+
+
+## Diagrama
+
+<img width="1946" height="804" alt="image" src="https://github.com/user-attachments/assets/719f946f-2dce-4a9d-b2e0-f3c2c43cba14" />
+
+
+
+---
+
+### 🔹 Historia #12 ‑ Evaluación automática de código con ChatGPT
 **Como** entrevistador  
 **Quiero** que el sistema ejecute y valide el código que envían los candidatos con ayuda de ChatGPT  
 **Para** recibir feedback inmediato y objetivo
@@ -287,7 +310,7 @@ Diagrama:
  
 ---
 
-### 🔹 Historia #12: Visualizar el perfil técnico del candidato
+### 🔹 Historia #13: Visualizar el perfil técnico del candidato
 
 **Como** entrevistador  
 **Quiero** consultar el perfil técnico de los candidatos  
