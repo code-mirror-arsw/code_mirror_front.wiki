@@ -279,7 +279,12 @@ Diagrama:
 - [ ] Envío de snippets desde el editor colaborativo  
 - [ ] Envío del resultado a ChatGPT para análisis cualitativo
 - [ ] Mostrar feedback detallado al entrevistador 
-- [ ] Almacenar informe en la oferta y vincularlo al candidato  
+- [ ] Almacenar informe en la oferta y vincularlo al candidato 
+
+## Diagrama
+
+<img width="2780" height="932" alt="image" src="https://github.com/user-attachments/assets/a9613ff8-c664-4b12-bd6b-bd9bf3fb7189" />
+ 
 ---
 
 ### 🔹 Historia #12: Visualizar el perfil técnico del candidato
