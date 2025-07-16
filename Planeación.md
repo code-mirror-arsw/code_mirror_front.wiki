@@ -269,7 +269,7 @@ Diagrama:
 
 ---
 
-### 🔹 Historia #13: Generación automática de problemas de código
+### 🔹 Historia #11: Generación automática de problemas de código
 
 **Como** un entrevistador,  
 **Quiero** generar un problema de programación personalizado con la ayuda de una IA  
