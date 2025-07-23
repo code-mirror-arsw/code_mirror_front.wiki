@@ -101,10 +101,8 @@ El proyecto se divide en **3 sprints** de **3 semanas** cada uno:
 **Criterios de aceptación**:
 - [ ] Formulario de login con campos de email y contraseña.
 - [ ] El sistema debe identificar automáticamente el rol del usuario al iniciar sesión.
-- [ ] Redirección al dashboard correspondiente según el rol.
 - [ ] Mensajes de error claros para credenciales incorrectas o inexistentes.
-- [ ] Autenticación segura (por ejemplo, token JWT o sesiones cifradas).
-- [ ] No permitir el acceso a funcionalidades fuera del rol del usuario autenticado.
+- [ ] Autenticación segura con JWT
 
 Diagrama:
 
@@ -119,15 +117,12 @@ Diagrama:
 
 **Criterios de aceptación**
 - [ ] Carga de CV en PDF
-- [ ] Envío del documento a ChatGPT para extraer: habilidades, años de experiencia, nivel académico
-- [ ] Persiste un registro **PerfilTécnico** vinculado al usuario  
+- [ ] Persiste hoja de vida vinculado al usuario  
 - [ ] Opción de revisar 
 
 ## diagrama:
 
 ![image](https://github.com/user-attachments/assets/bbcddf9a-e6e3-4c75-aed9-b89c3b3c7c70)
-
-
 
 ---
 
@@ -168,20 +163,7 @@ Diagrama:
 
 ---
 
-### 🔹 Historia #5 ‑ Postularse a una oferta con pre‑calificación IA
-**Como** candidato  
-**Quiero** postularme y obtener una respuesta inmediata de “Aplica / No aplica”  
-**Para** saber si continúo en el proceso
-
-**Criterios de aceptación**
-- [ ] Mostrar  justificación 
-- [ ] Registro de la evaluación 
-- [ ] No permitir repostularse si la oferta está cerrada o sin cupo  
-
-
----
-
-### 🔹 Historia #6: Aceptar candidatos y agruparlos
+### 🔹 Historia #5: Aceptar candidatos y agruparlos
 
 **Como** entrevistador  
 **Quiero** aceptar postulantes y agruparlos automáticamente  
@@ -197,7 +179,7 @@ Diagrama:
 ![image](https://github.com/user-attachments/assets/e7b90240-113f-4bd8-98a8-29ed7d727fdc)
 
 ---
-### 🔹 Historia #7: Programar entrevistas
+### 🔹 Historia #6: Programar entrevistas
 
 **Como** entrevistador  
 **Quiero** programar fecha y hora para entrevistas grupales  
@@ -213,7 +195,7 @@ Diagrama:
 
 ---
 
-### 🔹 Historia #8: Acceder a sala privada
+### 🔹 Historia #7: Acceder a sala privada
 
 **Como** candidato aceptado  
 **Quiero** acceder a una sala privada de entrevista  
@@ -230,7 +212,7 @@ Diagrama:
 ![image](https://github.com/user-attachments/assets/692bfac0-9fc6-4ef9-867e-3da0b63443ac)
 
 
-### 🔹 Historia #9: Sala colaborativa con código y audio en tiempo real
+### 🔹 Historia #8: Sala colaborativa con código y audio en tiempo real
 
 **Como** entrevistador  
 **Quiero** interactuar con candidatos en una sala virtual con código y audio en tiempo real  
@@ -253,7 +235,7 @@ Diagrama:
 
 ---
 
-### 🔹 Historia #10: Envío de notificaciones automáticas
+### 🔹 Historia #9: Envío de notificaciones automáticas
 
 **Como** sistema  
 **Quiero** enviar notificaciones por correo en eventos importantes  
@@ -309,17 +291,6 @@ Diagrama:
 <img width="2780" height="932" alt="image" src="https://github.com/user-attachments/assets/a9613ff8-c664-4b12-bd6b-bd9bf3fb7189" />
  
 ---
-
-### 🔹 Historia #13: Visualizar el perfil técnico del candidato
-
-**Como** entrevistador  
-**Quiero** consultar el perfil técnico de los candidatos  
-**Para** tomar decisiones informadas durante la selección
-
-**Criterios de aceptación**:
-- [ ] Acceso directo a CV.
-- [ ] Vista organizada y clara del perfil.
-- [ ] Posibilidad de descargar o guardar el perfil.
 
 
 
