@@ -1,38 +1,61 @@
-# Seguridad y Redes
+# ✅ Seguridad y Redes
 
-## 1. Arquitectura de Red
+## 1. Arquitectura de Red en Azure
 
-- Toda la infraestructura de microservicios se despliega dentro de una **VPC privada en AWS** con subredes segmentadas por entorno.
-- El **cliente (React)** se hospeda en **Azure Static Web Apps** y se comunica únicamente con el **API Gateway** a través de Internet (puerto `8280` sobre `HTTPS`).
-- El **API Gateway** (basado en Spring Cloud Gateway) es el único punto de entrada a los microservicios internos, expone el puerto `8080` para comunicación interna.
+- Toda la infraestructura de **microservicios** está desplegada en **Azure App Services**, dentro de una **red virtual (VNet)** 
+- El **cliente (React)** está hospedado en **Azure Static Web Apps**, el cual se comunica únicamente con el **API Gateway** mediante HTTPS.
+- El **API Gateway** (implementado con **Spring Cloud Gateway**) funciona como **único punto de entrada**, gestionando la comunicación entre el cliente y los microservicios internos.
+- La comunicación entre servicios está restringida dentro de la VNet, evitando exposición pública directa.
 
 ## 2. Control de Acceso
 
-- Cada **microservicio** solo acepta peticiones **provenientes del API Gateway** a través del puerto `8080` y de la IP específica del Gateway.
-- El **API Gateway** únicamente acepta peticiones desde la **URL del front React** , para evitar accesos no autorizados.
-- Se aplica autenticación y autorización usando **JWT** firmados, validados por el Gateway antes de redirigir cualquier petición.
+- Cada **microservicio** solo acepta peticiones **provenientes del API Gateway**, garantizando así control total del tráfico.
+- El **API Gateway** restringe el acceso exclusivamente a peticiones provenientes del dominio:
 
-## 3. Seguridad en los enlaces de entrevistas
+https://apigateway-b8exa0bnakh6bvhx.canadacentral-01.azurewebsites.net
 
-- Las URLs utilizadas para enlaces de entrevistas estarán **doblemente encriptadas**.
-- Se aplica un algoritmo personalizado con **firma propia**.
-- La URL incluye un timestamp verificado al momento del acceso para garantizar:
-  - Que la persona que accede es quien afirma ser.
-  - Que el enlace no ha expirado.
-  - Que no ha sido interceptado ni modificado.
+- Se implementa **autenticación y autorización mediante JWT**, los cuales son validados en el Gateway antes de reenviar solicitudes a servicios internos.
 
-## 4. Certificados y cifrado
+## 3. Seguridad en enlaces de entrevistas
 
-- Todos los servicios expuestos utilizan **HTTPS** con certificados válidos.
+- Las URLs para enlaces de entrevistas están **doblemente encriptadas**, usando un algoritmo con **firma personalizada**.
+- Cada enlace incluye un **timestamp** que:
+- Verifica la identidad de quien accede.
+- Garantiza que el enlace no ha expirado.
+- Previene accesos no autorizados o interceptados.
 
-## 5. Bases de Datos y Kafka
+## 4. Certificados y Cifrado
 
-- Cada microservicio cuenta con su propia base de datos **MySQL dockerizada** en su misma **máquina virtual EC2**, donde cada microservicio es el unico que se pude comunicar con su base de datos
-- No existe una base de datos compartida entre microservicios, lo que garantiza un fuerte **aislamiento y autonomía de datos**.
+- Todas las conexiones externas utilizan **HTTPS con certificados válidos y actualizados**.
+- El tráfico entre servicios se mantiene dentro de la **red privada**, reduciendo la exposición a ataques externos.
 
+## 5. Bases de Datos y Mensajería
 
-## 6. Reglas de Seguridad
+- Cada microservicio administra su propia base de datos **MySQL dockerizada** alojada en **Azure Container Instances** o **Azure VMs** conectadas a la VNet.
+- No existe una base de datos compartida entre servicios, promoviendo el **principio de autonomía y encapsulamiento**.
+- Se utiliza **Kafka** como sistema de mensajería, aislado en la red interna.
 
-- Se utilizan **grupos de seguridad de AWS** con:
-  - **Ingress**: acceso permitido solo a puertos específicos (`8080`, `8280`, `9092`, `3336`, `6379`) desde IPs autorizadas.
-  - **Egress**: salida habilitada sin restricciones para permitir dependencias externas
+## 6. Reglas de Seguridad de Red
+
+- Se definen reglas de **NSG (Network Security Groups)** para limitar el tráfico:
+- **Entradas (Ingress):** solo se permiten puertos específicos (`8080`, `8280`, `9092`, `3306`, `6379`) desde IPs o dominios autorizados.
+- **Salidas (Egress):** habilitadas para dependencias externas como APIs o proveedores.
+
+---
+
+# 🚀 Escalabilidad y Calidad
+
+## Microservicios y Escalabilidad
+
+- La arquitectura está basada en **microservicios**, lo que permite:
+- Escalabilidad **horizontal** (por servicio) según la carga.
+- Despliegues independientes sin afectar el sistema global.
+- Aislamiento de fallos y facilidad de mantenimiento.
+- Cada microservicio puede escalar automáticamente usando las capacidades de **Azure App Service Plan** o **AKS (Kubernetes)**.
+
+## Otros Criterios de Calidad
+
+- **Desacoplamiento:** cada componente es independiente, facilitando evolución continua.
+- **Automatización:** despliegues CI/CD automatizados con GitHub Actions o Azure Pipelines.
+- **Resiliencia:** uso de patrones como circuit breakers, timeouts y retries para evitar fallos en cascada.
+- **Seguridad:** tokens, aislamiento de red, cifrado en tránsito y en reposo, autenticación robusta.
